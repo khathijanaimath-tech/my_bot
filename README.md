@@ -40,3 +40,12 @@ The project includes robot description, sensor configuration, Gazebo simulation 
 ## Note
 Simulation, mapping and navigation results will be documented after successful testing.
 EOF
+
+## Dependencies
+
+This project uses the following ROS 2 packages:
+
+- [serial](https://github.com/joshnewans/serial)
+- [diffdrive_arduino](https://github.com/joshnewans/diffdrive_arduino)
+
+Clone these repositories into the `src` directory of your ROS 2 workspace.

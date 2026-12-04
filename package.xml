@@ -3,10 +3,9 @@
 <package format="3">
   <name>my_bot</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="my_email@email.com">Josh Newans</maintainer>
-  <license>TODO: License declaration</license>
-
+  <description>Differential drive robot simulation, SLAM mapping and autonomous navigation using ROS 2.</description>
+  <maintainer email="khathijanaimath@gmail.com">khathija nahimath</maintainer>
+  <license>Apache-2.0</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
 
     <!-- ─── Core ROS2 launch infrastructure ─────────────────────────────── -->
